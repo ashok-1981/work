@@ -1,0 +1,11 @@
+2026-08-29 07:17:02.639 [info] 
+
+
+
+
+2026-08-29 07:17:02.658 [info] Extension host agent started.
+2026-08-29 07:17:02.670 [info] Started initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-08-29 07:17:02.687 [info] Completed initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-08-29 07:17:09.128 [info] [172.16.13.193][e86dc1ef][ManagementConnection] New connection established.
+2026-08-29 07:17:11.540 [info] [172.16.13.193][ccc458f8][ExtensionHostConnection] New connection established.
+2026-08-29 07:17:11.545 [info] [172.16.13.193][ccc458f8][ExtensionHostConnection] <94> Launched Extension Host Process.

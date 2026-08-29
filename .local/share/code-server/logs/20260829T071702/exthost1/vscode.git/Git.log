@@ -1,0 +1,93 @@
+2026-08-29 07:17:14.328 [info] [main] Log level: Info
+2026-08-29 07:17:14.328 [info] [main] Validating found git in: "git"
+2026-08-29 07:17:14.329 [info] [main] Using git "2.25.1" from "git"
+2026-08-29 07:17:14.329 [info] [Model][doInitialScan] Initial repository scan started
+2026-08-29 07:17:14.329 [info] > git rev-parse --show-toplevel [9ms]
+2026-08-29 07:17:14.329 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:17:14.329 [info] > git rev-parse --show-toplevel [6ms]
+2026-08-29 07:17:14.329 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:17:14.329 [info] > git rev-parse --show-toplevel [7ms]
+2026-08-29 07:17:14.329 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:17:14.329 [info] > git rev-parse --show-toplevel [7ms]
+2026-08-29 07:17:14.329 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:17:14.329 [info] > git rev-parse --show-toplevel [7ms]
+2026-08-29 07:17:14.329 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:17:14.329 [info] > git rev-parse --show-toplevel [7ms]
+2026-08-29 07:17:14.329 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:17:14.329 [info] > git rev-parse --show-toplevel [5ms]
+2026-08-29 07:17:14.329 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:17:14.329 [info] > git rev-parse --show-toplevel [5ms]
+2026-08-29 07:17:14.329 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:17:14.329 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-08-29 07:17:22.307 [info] > git rev-parse --show-toplevel [16ms]
+2026-08-29 07:17:22.309 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:17:41.518 [info] > git rev-parse --show-toplevel [12ms]
+2026-08-29 07:17:41.519 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:20:20.652 [info] > git rev-parse --show-toplevel [10ms]
+2026-08-29 07:20:20.653 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:23:46.213 [info] > git rev-parse --show-toplevel [7ms]
+2026-08-29 07:23:46.215 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:23:51.629 [info] > git rev-parse --show-toplevel [7ms]
+2026-08-29 07:23:51.629 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:23:52.605 [info] > git rev-parse --show-toplevel [7ms]
+2026-08-29 07:23:52.605 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:23:53.054 [info] > git rev-parse --show-toplevel [8ms]
+2026-08-29 07:23:53.054 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:23:55.367 [info] > git rev-parse --show-toplevel [13ms]
+2026-08-29 07:23:55.367 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:24:45.793 [info] > git rev-parse --show-toplevel [9ms]
+2026-08-29 07:24:45.796 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:24:50.751 [info] > git rev-parse --show-toplevel [3ms]
+2026-08-29 07:24:50.751 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:32:54.538 [info] > git rev-parse --show-toplevel [5ms]
+2026-08-29 07:32:54.540 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:40:07.115 [info] > git rev-parse --show-toplevel [5ms]
+2026-08-29 07:40:07.116 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-29 07:44:00.890 [info] > git init [359ms]
+2026-08-29 07:44:00.913 [info] > git rev-parse --show-toplevel [19ms]
+2026-08-29 07:44:00.933 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [18ms]
+2026-08-29 07:44:00.941 [info] [Model][openRepository] Opened repository (path): /voc/work
+2026-08-29 07:44:00.941 [info] [Model][openRepository] Opened repository (real path): /voc/work
+2026-08-29 07:44:00.941 [info] [Model][openRepository] Opened repository (kind): repository
+2026-08-29 07:44:00.948 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-29 07:44:00.966 [info] > git config --get commit.template [15ms]
+2026-08-29 07:44:00.973 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [25ms]
+2026-08-29 07:44:00.973 [warning] [Git][getBranch] No such branch: master
+2026-08-29 07:44:01.005 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [28ms]
+2026-08-29 07:44:01.788 [info] > git show --textconv :Exercises/cd14763 C2 M2 Introduction to Strands SDK and AgentCore Runtime/Demo/README.md [17ms]
+2026-08-29 07:44:01.794 [info] > git ls-files --stage -- Exercises/cd14763 C2 M2 Introduction to Strands SDK and AgentCore Runtime/Demo/README.md [20ms]
+2026-08-29 07:44:01.807 [info] > git hash-object -t tree /dev/null [15ms]
+2026-08-29 07:44:01.807 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/Exercises/cd14763%20C2%20M2%20Introduction%20to%20Strands%20SDK%20and%20AgentCore%20Runtime/Demo/README.md.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2FExercises%2Fcd14763%20C2%20M2%20Introduction%20to%20Strands%20SDK%20and%20AgentCore%20Runtime%2FDemo%2FREADME.md%22%2C%22ref%22%3A%22%22%7D
+2026-08-29 07:44:01.814 [info] > git hash-object -t tree /dev/null [17ms]
+2026-08-29 07:44:01.815 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/Exercises/cd14763%20C2%20M2%20Introduction%20to%20Strands%20SDK%20and%20AgentCore%20Runtime/Demo/README.md.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2FExercises%2Fcd14763%20C2%20M2%20Introduction%20to%20Strands%20SDK%20and%20AgentCore%20Runtime%2FDemo%2FREADME.md%22%2C%22ref%22%3A%22%22%7D
+2026-08-29 07:44:01.933 [info] > git check-ignore -v -z --stdin [22ms]
+2026-08-29 07:44:03.552 [info] > git status -z -uall [2577ms]
+2026-08-29 07:44:03.614 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-29 07:44:03.631 [info] > git config --get commit.template [23ms]
+2026-08-29 07:44:03.632 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [28ms]
+2026-08-29 07:44:03.632 [warning] [Git][getBranch] No such branch: master
+2026-08-29 07:44:03.632 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2026-08-29 07:44:03.636 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [23ms]
+2026-08-29 07:44:03.636 [warning] [Git][getBranch] No such branch: master
+2026-08-29 07:44:04.339 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [662ms]
+2026-08-29 07:44:04.350 [info] > git status -z -uall [676ms]
